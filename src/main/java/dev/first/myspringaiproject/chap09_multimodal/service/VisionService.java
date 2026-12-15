@@ -185,3 +185,4 @@ public class VisionService {
             List<String> notes       // 참고 사항 (판정에 영향 없음)
     ) {}
 }
+
